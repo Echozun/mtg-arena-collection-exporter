@@ -1,0 +1,43 @@
+MTG Arena Collection Exporter - Download Instructions
+
+IF GOOGLE/ANTIVIRUS BLOCKS THE DOWNLOAD:
+
+This is a FALSE POSITIVE. The tool is safe and open-source.
+
+Why it gets flagged:
+- Contains mtga-tracker-daemon.exe (reads game memory)
+- Antivirus sees memory-reading as suspicious
+- It's completely safe - read-only access
+
+SOLUTIONS:
+
+Option 1: Use Chrome Override
+1. Click "Show all" in the blocked download warning
+2. Click "Keep dangerous file"
+3. It's safe, just flagged incorrectly
+
+Option 2: Firefox
+- Firefox usually doesn't flag it
+- Try downloading with Firefox instead
+
+Option 3: Direct from GitHub
+- Download from: [YOUR_GITHUB_LINK]
+- GitHub is a trusted source
+
+Option 4: Password-Protected Version
+- Password: MTGArena2026
+- Encrypted archives bypass most filters
+- Extract with 7-Zip or WinRAR
+
+Option 5: Add Antivirus Exception
+1. Open your antivirus settings
+2. Add folder exception for downloads
+3. Download the file
+4. Scan it yourself if concerned
+
+VERIFY FILE SAFETY:
+- Upload to VirusTotal.com
+- Check daemon source: https://github.com/frcaton/mtga-tracker-daemon
+- It's MIT licensed, open-source
+
+The daemon is used by thousands of Arena players and is completely safe.

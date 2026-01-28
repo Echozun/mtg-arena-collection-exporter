@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+*.egg
+
+# Data files (user-generated)
+data/collection.json
+data/card_cache.json
+data/debug_*.txt
+
+# Build artifacts
+dist/
+build/
+*.spec
+MTG_Arena_Exporter_Portable/
+*.zip
+*.7z
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Backups
+*backup*
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
